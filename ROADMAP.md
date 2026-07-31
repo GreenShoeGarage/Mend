@@ -1,49 +1,56 @@
-# MEND Roadmap after v1.4
+# MEND Roadmap after v2.0
 
-## v1.5 — Repair Evidence
-- OBJECT / PROBLEM / OBSERVATIONS / DIAGNOSIS / ACTION / OUTCOME / BARRIER / EVIDENCE view
-- OBSERVED vs INFERRED distinction
-- attachment metadata for photos, diagrams, receipts, manuals, measurements, screenshots
+## v2.1 — Event + Kiosk Mode
+- repair-event kiosk interface
+- locked event defaults
+- large touch controls
+- rapid New Repair
+- live event statistics
+- session closeout and package export
 
-## v1.6 — Diagnosis + Repair Timeline
-- Received → Diagnosed → Attempted → Outcome
-- optional field events such as opened, cleaned, measured, part identified, part replaced, adjusted, soldered, fabricated, reassembled, tested, deferred
-- diagnosis, suspected cause, confirmed cause, tests and measurements
+## v2.2 — QR Record Handoff
+- QR record reference/export
+- optional next-step handoff
+- no personal identity required
 
-## v1.7 — Parts, Tools + Repair Actions
-- structured parts records
-- original / aftermarket / fabricated / salvaged / generic provenance
-- costs, availability and lead time
-- tools used
-- repair actions, duration, follow-up, safety issues, previous repair evidence
+## v2.3 — Publication Workspace
+- Local Project → Privacy Check → Standard Check → Category Check → Publication Preview → Export Dataset
+- explicit extension inclusion/exclusion
+- never automatically publish
 
-## v1.8 — Advanced Analytics + Compare
-- full Barrier Map: Product Category → Problem → Outcome → Barrier
-- cohort comparison with sample sizes
-- deeper problem, barrier, group, event and brand analysis
-- no simplistic best/worst brand ranking
+## v2.4 — Longitudinal Studies
+- age at repair over time
+- changing barriers
+- category trends
+- recovery-potential trends
+- problem-pattern changes
 
-## v1.9 — Reports + Evidence Packages
-- PDF repair report
-- PDF analytics report
-- richer XLSX export
-- evidence package ZIP
-- export manifest with ORDS version, provider, mappings, transformations and extension metadata
+## v2.5 — Repair Resource Layer
+- manuals, schematics, guides, manufacturer documentation, part sources, community documentation
+- resources remain separate from evidence
 
-## v2.0 — Complete Repair Evidence + Analytics Platform
-- mature Capture → Diagnose → Attempt → Record Outcome → Analyze → Share workflow
-- Easy Mode remains approximately as simple as v1.0
+## v2.6 — External Dataset Workspace
+- source provenance
+- source-preserving transformations
+- imported/local distinction
+- Open Repair dataset workflows
 
-## Later v2.x
-- event/kiosk mode
-- QR handoff
-- publication workspace
-- longitudinal studies
-- repair resource layer
-- external dataset workspace
-- spare-parts landscape
-- non-ORDS repair mode
-- advanced research/statistical tools
+## v2.7 — Spare Parts Landscape
+- parts-related End-of-life barriers
+- affected categories and brands
+- cost and lead time
+- generic, fabricated, and salvaged alternatives
+
+## v2.8 — Non-ORDS Repair Mode
+- broader MEND-only repair records without forcing them into ORDS categories
+
+## v2.9 — Advanced Research Tools
+- confidence intervals
+- minimum sample thresholds
+- cohort normalization
+- contingency/trend/distribution analysis
+- missing-data and provenance tools
+- significance only when a statistical method is actually performed
 
 ## v3.0 — MEND Research Platform
-MEND functions simultaneously as a field instrument, repair archive, and research instrument while preserving the ORDS boundary.
+MEND functions as field instrument, repair archive, and research instrument while preserving the ORDS boundary.
